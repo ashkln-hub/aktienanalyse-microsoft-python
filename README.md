@@ -2,7 +2,7 @@
 
 Rendite- und Risikoanalyse der Microsoft-Aktie für den Zeitraum 2021–2025 mit Python – inklusive Benchmark-Vergleich mit dem S&P 500 Total Return Index.
 
-Projekt im Rahmen der Weiterbildung **„Python und Data Science im Finanzwesen“** an der IU Internationale Hochschule (Kurs: Projekt Programmierung mit Python, Stand 10/2026).
+Projekt im Rahmen der Weiterbildung **„Python und Data Science im Finanzwesen“** an der IU Internationale Hochschule (Kurs: Projekt Programmierung mit Python, Stand 11/2026).
 
 ## Leitfrage
 
@@ -24,7 +24,9 @@ Welche Rendite erzielte Microsoft, welches Risiko war damit verbunden und wie is
 - Datenbasis: **1.255 gemeinsame Handelstage** (04.01.2021–31.12.2025), keine fehlenden Werte
 - Wertzuwachs des bereinigten Kurses: **+131,53 %**
 - Korrelation der Tagesrenditen mit dem Markt: **0,76** · Beta: **1,15** (rollierend zwischen 0,91 und 1,40)
-- Vorsprung von Microsoft vor allem 2021 und 2023; in drei von fünf Kalenderjahren lag der Index vorn
+- Vorsprung von Microsoft nur 2021 (+25,2 PP) und 2023 (+31,9 PP); 2022, 2024 und 2025 lag der Index vorn
+- Renditeverteilung nicht normalverteilt: Exzess-Kurtosis 3,23, Jarque-Bera-Test p < 0,001 (schlechtester Tag −7,72 %, bester Tag +10,13 %)
+- CVaR (95 %, 1 Tag): −3,55 % · Kurs an 68,5 % der Handelstage über dem SMA 200
 
 ![Microsoft vs. S&P 500 Total Return – normierte Wertentwicklung](wertentwicklung.png)
 
@@ -45,8 +47,8 @@ Historische Kennzahlen sind keine Prognose. Die Analyse nutzt eine Datenquelle (
 
 | Datei | Inhalt |
 |---|---|
-| `Microsoft_Aktienanalyse.ipynb` | Jupyter Notebook mit Code, Ausgaben und Grafiken |
-| `Praesentation_Microsoft_Aktienanalyse.pdf` | Projektpräsentation (16 Folien) |
+| `Microsoft_Aktienanalyse.ipynb` | Jupyter Notebook mit Code, Ausgaben und Grafiken (57 Code-Zellen, 11 Abbildungen) |
+| `Praesentation_Microsoft_Aktienanalyse.pdf` | Projektpräsentation (17 Folien inkl. Abbildungs- und Literaturverzeichnis) |
 | `wertentwicklung.png` | Grafik: normierte Wertentwicklung (aus dem Notebook) |
 | `requirements.txt` | Benötigte Python-Pakete |
 
