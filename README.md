@@ -1,6 +1,6 @@
 # Aktienanalyse Microsoft (MSFT) vs. S&P 500 Total Return
 
-Rendite- und Risikoanalyse der Microsoft-Aktie für den Zeitraum 2021–2025 mit Python – inklusive Benchmark-Vergleich mit dem S&P 500 Total Return Index.
+Rendite- und Risikoanalyse der Microsoft-Aktie für den Zeitraum 2021-2025 mit Python, inklusive Benchmark-Vergleich mit dem S&P 500 Total Return Index.
 
 Projekt im Rahmen der Weiterbildung **„Python und Data Science im Finanzwesen“** an der IU Internationale Hochschule (Kurs: Projekt Programmierung mit Python, Stand 11/2026).
 
@@ -21,27 +21,27 @@ Welche Rendite erzielte Microsoft, welches Risiko war damit verbunden und wie is
 | Sharpe Ratio (rf = 0 %, Robustheitsprüfung) | 0,78 | 0,90 |
 | Sortino Ratio (rf = ^IRX) | 0,97 | 1,02 |
 
-- Datenbasis: **1.255 gemeinsame Handelstage** (04.01.2021–31.12.2025), keine fehlenden Werte
+- Datenbasis: **1.255 gemeinsame Handelstage** (04.01.2021 bis 31.12.2025), keine fehlenden Werte
 - Wertzuwachs des bereinigten Kurses: **+131,53 %**
-- Korrelation der Tagesrenditen mit dem Markt: **0,76** · Beta: **1,15** (rollierend zwischen 0,91 und 1,40)
-- Vorsprung von Microsoft nur 2021 (+25,2 PP) und 2023 (+31,9 PP); 2022, 2024 und 2025 lag der Index vorn
+- Korrelation der Tagesrenditen mit dem Markt: **0,76**, Beta: **1,15** (rollierend zwischen 0,91 und 1,40)
+- Vorsprung von Microsoft nur 2021 (+25,2 PP) und 2023 (+31,9 PP). 2022, 2024 und 2025 lag der Index vorn
 - Renditeverteilung nicht normalverteilt: Exzess-Kurtosis 3,23, Jarque-Bera-Test p < 0,001 (schlechtester Tag −7,72 %, bester Tag +10,13 %)
-- CVaR (95 %, 1 Tag): −3,55 % · Kurs an 68,5 % der Handelstage über dem SMA 200
+- CVaR (95 %, 1 Tag): −3,55 %, Kurs an 68,5 % der Handelstage über dem SMA 200
 
-![Microsoft vs. S&P 500 Total Return – normierte Wertentwicklung](wertentwicklung.png)
+![Microsoft vs. S&P 500 Total Return, normierte Wertentwicklung](wertentwicklung.png)
 
-**Fazit:** Microsoft erzielte die höhere Rendite, der S&P 500 TR das bessere Verhältnis von Rendite zu Risiko – nach Sharpe und Sortino, mit und ohne risikofreien Zinssatz.
+**Fazit:** Microsoft erzielte die höhere Rendite, der S&P 500 TR das bessere Verhältnis von Rendite zu Risiko, nach Sharpe und Sortino, mit und ohne risikofreien Zinssatz.
 
 ## Vorgehen
 
-1. **Daten beschaffen** – Yahoo Finance über `yfinance` (bereinigte Kurse; `^SP500TR` als Benchmark, `^IRX` als risikofreier Zinssatz)
-2. **Qualität prüfen** – Zeitraum, Datentypen, fehlende Werte, Abgleich der Handelstage und Zeitzonen
-3. **Kennzahlen berechnen** – Tages-, kumulative und geometrische Rendite (CAGR), Verteilung (Schiefe, Kurtosis, Jarque-Bera), Volatilität (gesamt und rollierend 30 Tage), Maximum Drawdown, VaR und CVaR, Sharpe und Sortino Ratio, Korrelation, Beta (gesamt und rollierend)
-4. **Visualisieren und einordnen** – Kursverlauf mit SMA 50/200, Drawdown, Volatilität, normierte Wertentwicklung, Risiko-Rendite-Diagramm, Kalenderjahresvergleich
+1. **Daten beschaffen:** Yahoo Finance über `yfinance` (bereinigte Kurse, `^SP500TR` als Benchmark, `^IRX` als risikofreier Zinssatz)
+2. **Qualität prüfen:** Zeitraum, Datentypen, fehlende Werte, Abgleich der Handelstage und Zeitzonen
+3. **Kennzahlen berechnen:** Tages-, kumulative und geometrische Rendite (CAGR), Verteilung (Schiefe, Kurtosis, Jarque-Bera), Volatilität (gesamt und rollierend 30 Tage), Maximum Drawdown, VaR und CVaR, Sharpe und Sortino Ratio, Korrelation, Beta (gesamt und rollierend)
+4. **Visualisieren und einordnen:** Kursverlauf mit SMA 50/200, Drawdown, Volatilität, normierte Wertentwicklung, Risiko-Rendite-Diagramm, Kalenderjahresvergleich
 
 ## Grenzen
 
-Historische Kennzahlen sind keine Prognose. Die Analyse nutzt eine Datenquelle (Yahoo Finance); beim erneuten Abruf können sich einzelne Werte durch Datenkorrekturen leicht verändern. Steuern, Transaktionskosten und Wechselkurseffekte für Euro-Anleger werden nicht berücksichtigt.
+Historische Kennzahlen sind keine Prognose. Die Analyse nutzt eine Datenquelle (Yahoo Finance). Beim erneuten Abruf können sich einzelne Werte durch Datenkorrekturen leicht verändern. Steuern, Transaktionskosten und Wechselkurseffekte für Euro-Anleger werden nicht berücksichtigt.
 
 ## Dateien
 
@@ -61,8 +61,8 @@ jupyter notebook Microsoft_Aktienanalyse.ipynb
 
 ## Werkzeuge
 
-Python · pandas · NumPy · SciPy · Matplotlib · yfinance · Jupyter
+Python, pandas, NumPy, SciPy, Matplotlib, yfinance, Jupyter
 
 ---
 
-**Ashraf Al Keilani** · Hannover · [LinkedIn](https://www.linkedin.com/in/ashraf-al-keilani)
+**Ashraf Al Keilani** | Hannover | [LinkedIn](https://www.linkedin.com/in/ashraf-al-keilani)
