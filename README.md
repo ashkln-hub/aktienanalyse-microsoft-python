@@ -2,7 +2,9 @@
 
 Rendite- und Risikoanalyse der Microsoft-Aktie für den Zeitraum 2021-2025 mit Python, inklusive Benchmark-Vergleich mit dem S&P 500 Total Return Index.
 
-Projekt im Rahmen der Weiterbildung **„Python und Data Science im Finanzwesen“** an der IU Internationale Hochschule (Kurs: Projekt Programmierung mit Python, Stand 11/2026).
+Projekt im Rahmen der Weiterbildung **„Python und Data Science im Finanzwesen“** an der IU Internationale Hochschule (Kurs: Projekt Programmierung mit Python, 10/2026).
+
+**Note: 1,0**
 
 ## Leitfrage
 
