@@ -1,6 +1,6 @@
-pandas
-numpy
-scipy
-matplotlib
-yfinance
-jupyter
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+yfinance==1.7.0
+jupyter==1.1.1
