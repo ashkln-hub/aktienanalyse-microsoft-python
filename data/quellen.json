@@ -1,0 +1,20 @@
+{
+  "MSFT": {
+    "datei": "MSFT.csv",
+    "abrufdatum": "17.12.2026",
+    "start": "2021-01-01",
+    "end_exklusiv": "2026-01-01"
+  },
+  "^IRX": {
+    "datei": "IRX.csv",
+    "abrufdatum": "17.12.2026",
+    "start": "2021-01-01",
+    "end_exklusiv": "2026-01-01"
+  },
+  "^SP500TR": {
+    "datei": "SP500TR.csv",
+    "abrufdatum": "17.12.2026",
+    "start": "2021-01-01",
+    "end_exklusiv": "2026-01-01"
+  }
+}
